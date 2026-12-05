@@ -133,7 +133,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			},
 			{
 				name: "笔墨迹",
-				url: "https://blogscn.fun/",
+				url: "https://bimoji.cn/",
 				external: true,
 				icon: "material-symbols:edit",
 			},
